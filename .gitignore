@@ -1,0 +1,9 @@
+localDependencies/
+venv/
+.venv/
+__pycache/
+.env
+credentials.json
+token.json
+screenshot*.png
+
